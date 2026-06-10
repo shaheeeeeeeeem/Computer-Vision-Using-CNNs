@@ -5,15 +5,17 @@ neural networks (CNNs) and their application to computer vision.
 
 ## Current Progress
 
-The project is currently in its setup and exploration stage. The main notebook
-currently:
+The main notebook currently explores:
 
-- imports PyTorch, NumPy, and scikit-learn;
-- installs TorchMetrics for future model evaluation; and
-- prepares access to scikit-learn's built-in sample images.
-
-CNN layers, model training, and evaluation experiments will be added as the
-project develops.
+- image loading, tensor conversion, channel ordering, cropping, and plotting;
+- convolutional filters, feature maps, max pooling, average pooling, and global
+  average pooling;
+- custom depthwise separable and residual layers;
+- a ResNet-34-style architecture built with PyTorch;
+- pretrained ConvNeXt inference with ImageNet class labels;
+- Flowers102 data loading and transfer-learning preparation;
+- image augmentation and bounding-box transformations; and
+- a preliminary flower-localization model.
 
 ## Repository Structure
 
@@ -55,7 +57,7 @@ Computer-Vision-Using-CNNs/
 3. Install the packages used by the notebook:
 
    ```bash
-   pip install jupyter numpy scikit-learn torch torchmetrics
+   pip install jupyter matplotlib numpy scikit-learn torch torchmetrics torchvision
    ```
 
 4. Open the notebook:
@@ -67,9 +69,12 @@ Computer-Vision-Using-CNNs/
 ## Learning Roadmap
 
 - [x] Set up the notebook and core libraries.
-- [ ] Explore image arrays and convolution operations.
-- [ ] Study padding, stride, activation functions, and pooling.
-- [ ] Build a CNN architecture with PyTorch.
+- [x] Explore image arrays and convolution operations.
+- [x] Study padding, stride, activation functions, and pooling.
+- [x] Build CNN and ResNet-style architectures with PyTorch.
+- [x] Run inference with a pretrained ConvNeXt model.
+- [x] Prepare Flowers102 for transfer learning.
+- [x] Explore image augmentation and bounding boxes.
 - [ ] Train and evaluate an image-classification model.
 - [ ] Visualize predictions and learned feature maps.
 
