@@ -1,12 +1,29 @@
 # Computer Vision Using CNNs
 
-A work-in-progress learning repository for exploring convolutional neural
-networks (CNNs) and their use in computer vision.
+A work-in-progress learning repository documenting my study of convolutional
+neural networks (CNNs) and their application to computer vision.
 
-## Current Contents
+## Current Progress
 
-- `notebooks/CNNs.ipynb` - introductory experiments with PyTorch, NumPy,
-  scikit-learn sample images, and TorchMetrics.
+The project is currently in its setup and exploration stage. The main notebook
+currently:
+
+- imports PyTorch, NumPy, and scikit-learn;
+- installs TorchMetrics for future model evaluation; and
+- prepares access to scikit-learn's built-in sample images.
+
+CNN layers, model training, and evaluation experiments will be added as the
+project develops.
+
+## Repository Structure
+
+```text
+Computer-Vision-Using-CNNs/
+|-- notebooks/
+|   `-- CNNs.ipynb
+|-- .gitignore
+`-- README.md
+```
 
 ## Getting Started
 
@@ -35,26 +52,28 @@ networks (CNNs) and their use in computer vision.
    source .venv/bin/activate
    ```
 
-3. Install the packages currently used by the notebook:
+3. Install the packages used by the notebook:
 
    ```bash
    pip install jupyter numpy scikit-learn torch torchmetrics
    ```
 
-4. Start Jupyter:
+4. Open the notebook:
 
    ```bash
-   jupyter notebook
+   jupyter notebook notebooks/CNNs.ipynb
    ```
 
-## Learning Goals
+## Learning Roadmap
 
-- Understand convolution, padding, stride, and pooling.
-- Build CNN architectures with PyTorch.
-- Train and evaluate image-classification models.
-- Visualize learned features and model predictions.
+- [x] Set up the notebook and core libraries.
+- [ ] Explore image arrays and convolution operations.
+- [ ] Study padding, stride, activation functions, and pooling.
+- [ ] Build a CNN architecture with PyTorch.
+- [ ] Train and evaluate an image-classification model.
+- [ ] Visualize predictions and learned feature maps.
 
 ## Status
 
-This repository is actively being developed as I learn CNNs. Notebooks,
-experiments, and documentation will be updated over time.
+This repository is actively being developed as I learn CNNs. The roadmap and
+notebook will be updated as new concepts and experiments are completed.
